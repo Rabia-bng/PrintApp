@@ -18,6 +18,7 @@ public class PrinterApp {
         System.out.println(number1 + " * " + number2 + " = " + multiplication);
         addition = number1 + number2;
         System.out.println(number1 + " + " + number2 + " = " + addition);
+        // Subtraction
         subtraction = number1 - number2;
         System.out.println(number1 + " - " + number2 + " = " + subtraction);
         division = (double) number1 / number2;
