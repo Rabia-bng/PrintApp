@@ -4,6 +4,7 @@ public class PrinterApp {
         int number1, number2;
         int multiplication, addition, subtraction;
         double division;
+         // Assign values
         creator = "Your Name";
         number1 = 5;
         number2 = 2;
